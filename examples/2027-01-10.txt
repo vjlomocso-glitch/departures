@@ -1,0 +1,64 @@
+# Departures, saved 2027-01-10. Test entries only.
+# Log of Claude: lines 9 to 13, last 9e91c1ba1ae2fe8f229808247d6696f5de118c9bbf0b5dc0ea9124c0c2da7565
+# Not certain: 1 upload by Claude. A file whose name is already in Drive is skipped, and the log doesn't say so.
+# Log of Another AI: lines 1 to 1, last 05ac38d30d3365ec0182acf9299d257dca6dab7c5eb9d30e208ea06aa0a2e79c
+
+Day: 2027-01-03
+Kind: sending
+What: names of folders (this ledger)
+Who: Proton Drive
+CanRead: says-no
+SeenBy: log
+Test: yes
+
+Day: 2027-01-03
+Kind: sending
+What: this ledger
+Who: Proton Drive
+CanRead: says-no
+SeenBy: log
+Test: yes
+
+Day: 2027-01-03
+Kind: sending
+What: this ledger
+Count: 1
+Who: Claude
+CanRead: yes
+SeenBy: log
+Test: yes
+
+Day: 2027-01-06
+Kind: sending
+What: this ledger
+Count: 1
+Who: Another AI
+CanRead: yes
+SeenBy: log
+Test: yes
+
+Day: 2027-01-08
+Kind: sending
+What: recipes
+Count: 1
+Who: Claude
+CanRead: yes
+SeenBy: log
+Test: yes
+
+Day: 2027-01-09
+Kind: saying
+What: photo of an ID
+Who: a bank
+Said: deleted
+SeenBy: me
+Test: yes
+
+Day: 2027-01-10
+Kind: sending
+What: this ledger
+Count: 1
+Who: Claude
+CanRead: yes
+SeenBy: log
+Test: yes

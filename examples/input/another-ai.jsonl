@@ -1,0 +1,1 @@
+{"ts":"2027-01-06T01:00:00.000Z","seq":1,"tool":"drive_read_content","args":{"path":"/my-files/Departures/2027-01-03.txt"},"outcome":"ok","durationMs":4000,"prev":"0000000000000000000000000000000000000000000000000000000000000000","hash":"05ac38d30d3365ec0182acf9299d257dca6dab7c5eb9d30e208ea06aa0a2e79c"}

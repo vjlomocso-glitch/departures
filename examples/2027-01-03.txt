@@ -1,0 +1,55 @@
+# Departures, saved 2027-01-03. Test entries only.
+# Log of Claude: lines 1 to 8, last 8e5d6e33505e46743f1d8206203997fbd9da2aa5ff54598a5d08f9253c293701
+# Not entries: Claude's log also has 1 download to the computer. It can't show whether Claude opened anything there.
+# Not entries: Claude's log also has 1 call that was refused or failed.
+# Not entries: Claude's log also has 1 other change, such as moving a file.
+
+Day: 2027-01-01
+Kind: sending
+What: this ledger
+Who: Claude
+CanRead: yes
+SeenBy: me
+Test: yes
+
+Day: 2027-01-02
+Kind: sending
+What: photo of an ID
+Who: a bank
+CanRead: yes
+SeenBy: me
+Test: yes
+
+Day: 2027-01-02
+Kind: sending
+What: names of files (travel notes)
+Who: Claude
+CanRead: yes
+SeenBy: log
+Test: yes
+
+Day: 2027-01-03
+Kind: sending
+What: backup of photos
+Who: a storage service
+CanRead: no
+SeenBy: me
+Test: yes
+
+Day: 2027-01-03
+Kind: sending
+What: travel notes
+Count: 2
+Who: Claude
+CanRead: yes
+SeenBy: log
+Test: yes
+
+Day: 2027-01-03
+Kind: sending
+What: recipes
+Count: 1
+Who: Claude
+CanRead: yes
+SeenBy: log
+Test: yes

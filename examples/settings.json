@@ -1,0 +1,9 @@
+{
+  "timeZone": "Asia/Singapore",
+  "begins": null,
+  "kinds": {
+    "/my-files/claude-test/trips": "travel notes",
+    "/my-files/claude-test/recipes": "recipes",
+    "/my-files/Departures": "this ledger"
+  }
+}

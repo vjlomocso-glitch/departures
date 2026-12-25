@@ -1,0 +1,41 @@
+DEPARTURES 2027
+Test entries only. Nothing here is real.
+
+LOOK AT THIS
+- Another AI opened this ledger on Jan 6. You hadn't chosen Another AI as a reader.
+
+WHO MAY READ THIS LEDGER
+- You
+- Claude, since Jan 1
+  Opened it on Jan 3, Jan 10 [log]
+
+WHAT WENT OUT, AND TO WHOM
+[you] = you noted it. [log] = a log shows it.
+
+A bank (can read it)
+- Jan 2: photo of an ID [you]
+- Jan 9: said "deleted" about the photo of an ID
+
+A storage service (can't read it, you locked it)
+- Jan 3: backup of photos [you]
+
+Claude (can read it)
+- Jan 2: names of files (travel notes) [log]
+- Jan 3: travel notes, 2 files [log]
+- Jan 3: recipes, 1 file [log]
+- Jan 8: recipes, 1 file [log]
+
+Proton Drive (says it can't read it)
+- Jan 3: names of folders (this ledger) [log]
+- Jan 3: this ledger [log]
+
+WHAT THIS DOESN'T SHOW
+- Anything not listed is not recorded. That doesn't mean it wasn't sent.
+- A company that says "deleted", or that it can't read something, has only said it.
+- Claude's log also has 1 download to the computer. It can't show whether Claude opened anything there.
+- Claude's log also has 1 call that was refused or failed.
+- Claude's log also has 1 other change, such as moving a file.
+- Not certain: 1 upload by Claude. A file whose name is already in Drive is skipped, and the log doesn't say so.
+
+From 2 saved files.
+

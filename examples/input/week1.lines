@@ -1,0 +1,20 @@
+Day: 2027-01-01
+Kind: sending
+What: this ledger
+Who: Claude
+CanRead: yes
+SeenBy: me
+
+Day: 2027-01-02
+Kind: sending
+What: photo of an ID
+Who: a bank
+CanRead: yes
+SeenBy: me
+
+Day: 2027-01-03
+Kind: sending
+What: backup of photos
+Who: a storage service
+CanRead: no
+SeenBy: me
